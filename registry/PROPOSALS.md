@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-11-29. 80 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-11-30. 80 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -86,11 +86,12 @@ Or reply in the session with the IDs to accept or reject.
 | P-101 | 2026-11-26 | [SAP-samples/hana-cloud-learning](https://github.com/SAP-samples/hana-cloud-learning) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | This repository contains sample code and sample data for SAP HANA Cloud learning content such as like learning tracks, tutorials, and missions. · ★43 · SAP official · pushed 2026-11-23 |
 | P-102 | 2026-11-28 | [shrek-abaper/sap-watt](https://github.com/shrek-abaper/sap-watt) | — · — · — | — | ARK GitHub lane (sap) | Watt: an evidence-first engineering CLI for SAP lifecycle work. Controlled ADT/ABAP operations with companion Skills for code review, transport risk assessment  · ★51 · community · pushed 2026-11-28 |
 
-## Stale on the live page (3)
+## Stale on the live page (4)
 
-- R-021 [Architecting the Unified Semantic Layer — the data foundation](https://learning.sap.com/courses/guiding-ai-driven-transformation-as-an-sap-enterprise-architect/architecting-the-unified-semantic-layer-the-data-foundation) — last checked 2026-11-23
-- R-134 [Unilever](https://www.microsoft.com/en/customers/story/1636966914474684948-unilever-consumer-goods-sap-on-azure) — last checked 2026-11-23
-- R-166 [BMW Group (Regensburg plant)](https://erp.today/case-study-snp-drives-successful-sap-s-4hana-rollout-at-bmw-group-plant-regensburg/) — last checked 2026-11-23
+- R-021 [Architecting the Unified Semantic Layer — the data foundation](https://learning.sap.com/courses/guiding-ai-driven-transformation-as-an-sap-enterprise-architect/architecting-the-unified-semantic-layer-the-data-foundation) — last checked 2026-11-30
+- R-107 [JD Group](https://sapinsider.org/wp-content/uploads/2025/03/JD-Group-Case-Study.pdf) — last checked 2026-11-30
+- R-134 [Unilever](https://www.microsoft.com/en/customers/story/1636966914474684948-unilever-consumer-goods-sap-on-azure) — last checked 2026-11-30
+- R-166 [BMW Group (Regensburg plant)](https://erp.today/case-study-snp-drives-successful-sap-s-4hana-rollout-at-bmw-group-plant-regensburg/) — last checked 2026-11-30
 
 ## Decided (22)
 
