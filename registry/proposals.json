@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Review queue. ARK and operator pastes land here as state=open. Accept or reject with scripts/refs.py; nothing reaches the live page without a person accepting it.",
  "proposals": [
   {
@@ -2121,6 +2121,44 @@
    "proposed": "2026-11-28",
    "state": "open",
    "note": "Watt: an evidence-first engineering CLI for SAP lifecycle work. Controlled ADT/ABAP operations with companion Skills for code review, transport risk assessment  · ★51 · community · pushed 2026-11-28"
+  },
+  {
+   "id": "P-103",
+   "title": "DidroAI/sap-ui-mcp",
+   "url": "https://github.com/DidroAI/sap-ui-mcp",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (sap)",
+   "proposed": "2026-12-01",
+   "state": "open",
+   "note": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens. · ★34 · community · pushed 2026-11-30"
+  },
+  {
+   "id": "P-104",
+   "title": "SAP-samples/hana-opensap-cloud-2020",
+   "url": "https://github.com/SAP-samples/hana-opensap-cloud-2020",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (topic:sap-btp)",
+   "proposed": "2026-12-01",
+   "state": "open",
+   "note": "Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud Application Programming Model developers, and SAP Business · ★81 · SAP official · pushed 2026-11-30"
   }
  ]
 }

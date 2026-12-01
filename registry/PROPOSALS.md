@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-11-30. 80 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-12-01. 82 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -85,6 +85,8 @@ Or reply in the session with the IDs to accept or reject.
 | P-100 | 2026-11-23 | [w1ccc/sap-data-mcp](https://github.com/w1ccc/sap-data-mcp) | — · — · — | — | ARK GitHub lane (sap) | Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credent · ★40 · community · pushed 2026-11-22 |
 | P-101 | 2026-11-26 | [SAP-samples/hana-cloud-learning](https://github.com/SAP-samples/hana-cloud-learning) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | This repository contains sample code and sample data for SAP HANA Cloud learning content such as like learning tracks, tutorials, and missions. · ★43 · SAP official · pushed 2026-11-23 |
 | P-102 | 2026-11-28 | [shrek-abaper/sap-watt](https://github.com/shrek-abaper/sap-watt) | — · — · — | — | ARK GitHub lane (sap) | Watt: an evidence-first engineering CLI for SAP lifecycle work. Controlled ADT/ABAP operations with companion Skills for code review, transport risk assessment  · ★51 · community · pushed 2026-11-28 |
+| P-103 | 2026-12-01 | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | — · — · — | — | ARK GitHub lane (sap) | MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens. · ★34 · community · pushed 2026-11-30 |
+| P-104 | 2026-12-01 | [SAP-samples/hana-opensap-cloud-2020](https://github.com/SAP-samples/hana-opensap-cloud-2020) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud Application Programming Model developers, and SAP Business · ★81 · SAP official · pushed 2026-11-30 |
 
 ## Stale on the live page (4)
 
