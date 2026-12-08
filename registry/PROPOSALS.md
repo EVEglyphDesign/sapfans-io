@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-12-07. 82 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-12-08. 83 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -87,6 +87,7 @@ Or reply in the session with the IDs to accept or reject.
 | P-102 | 2026-11-28 | [shrek-abaper/sap-watt](https://github.com/shrek-abaper/sap-watt) | — · — · — | — | ARK GitHub lane (sap) | Watt: an evidence-first engineering CLI for SAP lifecycle work. Controlled ADT/ABAP operations with companion Skills for code review, transport risk assessment  · ★51 · community · pushed 2026-11-28 |
 | P-103 | 2026-12-01 | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | — · — · — | — | ARK GitHub lane (sap) | MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens. · ★34 · community · pushed 2026-11-30 |
 | P-104 | 2026-12-01 | [SAP-samples/hana-opensap-cloud-2020](https://github.com/SAP-samples/hana-opensap-cloud-2020) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud Application Programming Model developers, and SAP Business · ★81 · SAP official · pushed 2026-11-30 |
+| P-105 | 2026-12-08 | [SAP/agent-quality-inspect](https://github.com/SAP/agent-quality-inspect) | — · — · — | — | ARK GitHub lane (sap) | Evaluation package that allows benchmarking of agentic AIs from various sources and frameworks by producing statistical results which can be compared across dif · ★79 · SAP official · pushed 2026-12-07 |
 
 ## Stale on the live page (4)
 
