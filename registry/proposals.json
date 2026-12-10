@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "note": "Review queue. ARK and operator pastes land here as state=open. Accept or reject with scripts/refs.py; nothing reaches the live page without a person accepting it.",
  "proposals": [
   {
@@ -2178,6 +2178,25 @@
    "proposed": "2026-12-08",
    "state": "open",
    "note": "Evaluation package that allows benchmarking of agentic AIs from various sources and frameworks by producing statistical results which can be compared across dif · ★79 · SAP official · pushed 2026-12-07"
+  },
+  {
+   "id": "P-106",
+   "title": "SAP/STARS",
+   "url": "https://github.com/SAP/STARS",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (sap)",
+   "proposed": "2026-12-10",
+   "state": "open",
+   "note": "AI agent whose purpose is to conduct vulnerability tests on LLMs from SAP AI Core or from local deployments, or models from HuggingFace. The goal of this projec · ★46 · SAP official · pushed 2026-12-09"
   }
  ]
 }
