@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "note": "Review queue. ARK and operator pastes land here as state=open. Accept or reject with scripts/refs.py; nothing reaches the live page without a person accepting it.",
  "proposals": [
   {
@@ -2197,6 +2197,44 @@
    "proposed": "2026-12-10",
    "state": "open",
    "note": "AI agent whose purpose is to conduct vulnerability tests on LLMs from SAP AI Core or from local deployments, or models from HuggingFace. The goal of this projec · ★46 · SAP official · pushed 2026-12-09"
+  },
+  {
+   "id": "P-107",
+   "title": "ui5-community/generator-easy-ui5",
+   "url": "https://github.com/ui5-community/generator-easy-ui5",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (topic:sap-btp)",
+   "proposed": "2026-12-17",
+   "state": "open",
+   "note": "Meta-generator for various project types within the UI5 Universe · ★268 · community · pushed 2026-12-16"
+  },
+  {
+   "id": "P-108",
+   "title": "bhatiadong2734/sap-gui",
+   "url": "https://github.com/bhatiadong2734/sap-gui",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (topic:sap-btp)",
+   "proposed": "2026-12-17",
+   "state": "open",
+   "note": "Sap GUI is a client for accessing SAP systems from desktop computers. Supports Windows connectivity, transaction navigation and multi-system session management. · ★172 · community · pushed 2026-12-13"
   }
  ]
 }

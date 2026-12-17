@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-12-16. 84 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-12-17. 86 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -89,6 +89,8 @@ Or reply in the session with the IDs to accept or reject.
 | P-104 | 2026-12-01 | [SAP-samples/hana-opensap-cloud-2020](https://github.com/SAP-samples/hana-opensap-cloud-2020) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Exercise materials for openSAP courses targeted to application developers, SAP HANA developers, Cloud Application Programming Model developers, and SAP Business · ★81 · SAP official · pushed 2026-11-30 |
 | P-105 | 2026-12-08 | [SAP/agent-quality-inspect](https://github.com/SAP/agent-quality-inspect) | — · — · — | — | ARK GitHub lane (sap) | Evaluation package that allows benchmarking of agentic AIs from various sources and frameworks by producing statistical results which can be compared across dif · ★79 · SAP official · pushed 2026-12-07 |
 | P-106 | 2026-12-10 | [SAP/STARS](https://github.com/SAP/STARS) | — · — · — | — | ARK GitHub lane (sap) | AI agent whose purpose is to conduct vulnerability tests on LLMs from SAP AI Core or from local deployments, or models from HuggingFace. The goal of this projec · ★46 · SAP official · pushed 2026-12-09 |
+| P-107 | 2026-12-17 | [ui5-community/generator-easy-ui5](https://github.com/ui5-community/generator-easy-ui5) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Meta-generator for various project types within the UI5 Universe · ★268 · community · pushed 2026-12-16 |
+| P-108 | 2026-12-17 | [bhatiadong2734/sap-gui](https://github.com/bhatiadong2734/sap-gui) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Sap GUI is a client for accessing SAP systems from desktop computers. Supports Windows connectivity, transaction navigation and multi-system session management. · ★172 · community · pushed 2026-12-13 |
 
 ## Stale on the live page (4)
 
