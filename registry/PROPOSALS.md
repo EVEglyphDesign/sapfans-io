@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-12-20. 86 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-12-21. 86 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -94,10 +94,10 @@ Or reply in the session with the IDs to accept or reject.
 
 ## Stale on the live page (4)
 
-- R-021 [Architecting the Unified Semantic Layer — the data foundation](https://learning.sap.com/courses/guiding-ai-driven-transformation-as-an-sap-enterprise-architect/architecting-the-unified-semantic-layer-the-data-foundation) — last checked 2026-12-14
-- R-107 [JD Group](https://sapinsider.org/wp-content/uploads/2025/03/JD-Group-Case-Study.pdf) — last checked 2026-12-14
-- R-134 [Unilever](https://www.microsoft.com/en/customers/story/1636966914474684948-unilever-consumer-goods-sap-on-azure) — last checked 2026-12-14
-- R-166 [BMW Group (Regensburg plant)](https://erp.today/case-study-snp-drives-successful-sap-s-4hana-rollout-at-bmw-group-plant-regensburg/) — last checked 2026-12-14
+- R-021 [Architecting the Unified Semantic Layer — the data foundation](https://learning.sap.com/courses/guiding-ai-driven-transformation-as-an-sap-enterprise-architect/architecting-the-unified-semantic-layer-the-data-foundation) — last checked 2026-12-21
+- R-107 [JD Group](https://sapinsider.org/wp-content/uploads/2025/03/JD-Group-Case-Study.pdf) — last checked 2026-12-21
+- R-134 [Unilever](https://www.microsoft.com/en/customers/story/1636966914474684948-unilever-consumer-goods-sap-on-azure) — last checked 2026-12-21
+- R-166 [BMW Group (Regensburg plant)](https://erp.today/case-study-snp-drives-successful-sap-s-4hana-rollout-at-bmw-group-plant-regensburg/) — last checked 2026-12-21
 
 ## Decided (22)
 
