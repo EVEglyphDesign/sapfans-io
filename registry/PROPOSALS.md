@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-12-22. 86 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2026-12-23. 87 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -91,6 +91,7 @@ Or reply in the session with the IDs to accept or reject.
 | P-106 | 2026-12-10 | [SAP/STARS](https://github.com/SAP/STARS) | — · — · — | — | ARK GitHub lane (sap) | AI agent whose purpose is to conduct vulnerability tests on LLMs from SAP AI Core or from local deployments, or models from HuggingFace. The goal of this projec · ★46 · SAP official · pushed 2026-12-09 |
 | P-107 | 2026-12-17 | [ui5-community/generator-easy-ui5](https://github.com/ui5-community/generator-easy-ui5) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Meta-generator for various project types within the UI5 Universe · ★268 · community · pushed 2026-12-16 |
 | P-108 | 2026-12-17 | [bhatiadong2734/sap-gui](https://github.com/bhatiadong2734/sap-gui) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Sap GUI is a client for accessing SAP systems from desktop computers. Supports Windows connectivity, transaction navigation and multi-system session management. · ★172 · community · pushed 2026-12-13 |
+| P-109 | 2026-12-23 | [Jack-Liang/sap-for-agents](https://github.com/Jack-Liang/sap-for-agents) | — · — · — | — | ARK GitHub lane (sap) | SAP NWRFC → REST gateway designed for AI agents: search, inspect, invoke RFC/BAPI, read tables, triage ST22 dumps, and edit ABAP code over plain HTTP · ★25 · community · pushed 2026-12-19 |
 
 ## Stale on the live page (4)
 

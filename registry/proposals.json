@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "note": "Review queue. ARK and operator pastes land here as state=open. Accept or reject with scripts/refs.py; nothing reaches the live page without a person accepting it.",
  "proposals": [
   {
@@ -2235,6 +2235,25 @@
    "proposed": "2026-12-17",
    "state": "open",
    "note": "Sap GUI is a client for accessing SAP systems from desktop computers. Supports Windows connectivity, transaction navigation and multi-system session management. · ★172 · community · pushed 2026-12-13"
+  },
+  {
+   "id": "P-109",
+   "title": "Jack-Liang/sap-for-agents",
+   "url": "https://github.com/Jack-Liang/sap-for-agents",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (sap)",
+   "proposed": "2026-12-23",
+   "state": "open",
+   "note": "SAP NWRFC → REST gateway designed for AI agents: search, inspect, invoke RFC/BAPI, read tables, triage ST22 dumps, and edit ABAP code over plain HTTP · ★25 · community · pushed 2026-12-19"
   }
  ]
 }
