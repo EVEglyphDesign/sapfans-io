@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-23",
+ "updated": "2027-01-01",
  "note": "Review queue. ARK and operator pastes land here as state=open. Accept or reject with scripts/refs.py; nothing reaches the live page without a person accepting it.",
  "proposals": [
   {
@@ -2254,6 +2254,25 @@
    "proposed": "2026-12-23",
    "state": "open",
    "note": "SAP NWRFC → REST gateway designed for AI agents: search, inspect, invoke RFC/BAPI, read tables, triage ST22 dumps, and edit ABAP code over plain HTTP · ★25 · community · pushed 2026-12-19"
+  },
+  {
+   "id": "P-110",
+   "title": "SAP/terraform-exporter-btp",
+   "url": "https://github.com/SAP/terraform-exporter-btp",
+   "why": null,
+   "lane": null,
+   "role": [],
+   "product": null,
+   "format": null,
+   "level": null,
+   "access": null,
+   "source": null,
+   "priority": null,
+   "credit": null,
+   "found_by": "ARK GitHub lane (topic:sap-btp)",
+   "proposed": "2027-01-01",
+   "state": "open",
+   "note": "The Terraform Exporter for SAP BTP is a tool that helps export resources from a SAP BTP account.  It generates Terraform scripts for the import of resources and · ★34 · SAP official · pushed 2027-01-01"
   }
  ]
 }

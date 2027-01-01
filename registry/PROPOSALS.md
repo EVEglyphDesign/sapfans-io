@@ -1,6 +1,6 @@
 # Review list — proposed references
 
-Updated 2026-12-31. 87 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
+Updated 2027-01-01. 88 open. Accept: `python3 scripts/refs.py accept P-001 --why "one line"` · Reject: `... reject P-001 --reason "..."`.
 Or reply in the session with the IDs to accept or reject.
 
 | ID | Proposed | Title | Lane · Role · Product | Pri | Found by | Note |
@@ -92,6 +92,7 @@ Or reply in the session with the IDs to accept or reject.
 | P-107 | 2026-12-17 | [ui5-community/generator-easy-ui5](https://github.com/ui5-community/generator-easy-ui5) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Meta-generator for various project types within the UI5 Universe · ★268 · community · pushed 2026-12-16 |
 | P-108 | 2026-12-17 | [bhatiadong2734/sap-gui](https://github.com/bhatiadong2734/sap-gui) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | Sap GUI is a client for accessing SAP systems from desktop computers. Supports Windows connectivity, transaction navigation and multi-system session management. · ★172 · community · pushed 2026-12-13 |
 | P-109 | 2026-12-23 | [Jack-Liang/sap-for-agents](https://github.com/Jack-Liang/sap-for-agents) | — · — · — | — | ARK GitHub lane (sap) | SAP NWRFC → REST gateway designed for AI agents: search, inspect, invoke RFC/BAPI, read tables, triage ST22 dumps, and edit ABAP code over plain HTTP · ★25 · community · pushed 2026-12-19 |
+| P-110 | 2027-01-01 | [SAP/terraform-exporter-btp](https://github.com/SAP/terraform-exporter-btp) | — · — · — | — | ARK GitHub lane (topic:sap-btp) | The Terraform Exporter for SAP BTP is a tool that helps export resources from a SAP BTP account.  It generates Terraform scripts for the import of resources and · ★34 · SAP official · pushed 2027-01-01 |
 
 ## Stale on the live page (4)
 
